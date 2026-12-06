@@ -1,0 +1,20 @@
+{
+  "name": "initools",
+  "package": "INITools",
+  "version": "1.0.0",
+  "title": "مكتبة initools — مكتبة initools للغة APL للغة APL",
+  "description": "مكتبة initools للغة APL. كلمات عربية للغة APL تلف حزمة initools.",
+  "entry": "initools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "INITools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "initools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-initools"
+}
